@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mon premier projet</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Bonjour GitHub 🚀</h1>
+
+  <p id="message">Clique sur le bouton</p>
+
+  <button onclick="changerMessage()">
+    Cliquer
+  </button>
+
+  <script>
+    function changerMessage() {
+      document.getElementById("message").innerHTML =
+        "Tu as réussi ton premier projet !";
+    }
+  </script>
+</body>
+</html>
